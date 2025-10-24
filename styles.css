@@ -1,0 +1,199 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #6f88ff 0%, #b4abfa 50%, #d0e3f2 100%);
+}
+
+main {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home {
+  position: absolute;
+  top: 20px;
+  left: 70px;
+  color: white;
+  text-decoration: none;
+  display: flex;
+  background: none;
+  justify-content: center;
+}
+
+.logo {
+  display: flex;
+  background: none;
+  justify-content: center;
+  margin-bottom: 20px;
+  color: white;
+  gap: 8px;
+}
+
+.card {
+  width: 470px;
+  height: 550px;
+  background-color: white;
+  border-radius: 40px;
+  padding: 40px 80px;
+  box-shadow: 6px 6px 15px 0px #00000040;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  color: black;
+}
+
+.subtitulo {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 200;
+  color: #cccdd2;
+  margin-bottom: 30px;
+}
+
+.formulario {
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Correo */
+.contenedor_correo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.lbl_correo {
+  margin-left: 15px;
+  margin-bottom: 5px;
+  color: #424242;
+  font-weight: 800;
+}
+
+.input_correo {
+  border-radius: 5px;
+  height: 35px;
+  border: 1px solid #e0e0e0;
+  padding-left: 15px;
+}
+
+/* Contraseña */
+.contenedor_password {
+  display: flex;
+  flex-direction: column;
+}
+
+.lbl_password {
+  margin-left: 15px;
+  margin-bottom: 5px;
+  color: #424242;
+  font-weight: 800;
+}
+
+.input_password {
+  border-radius: 5px;
+  height: 35px;
+  border: 1px solid #e0e0e0;
+  padding-left: 15px;
+}
+
+/* Remember */
+.contenedor_remember {
+  display: flex;
+  margin-top: 10px;
+}
+
+.chk_remember {
+  margin-left: 12px;
+  margin-top: 10px;
+}
+
+.lbl_remember {
+  padding-left: 10px;
+  padding-top: 10px;
+  color: #babdc0;
+}
+
+.olvidar {
+  padding-top: 10px;
+  padding-left: 82px;
+  text-decoration: none;
+}
+
+.btn {
+  /* Quitar subrayado */
+  margin-top: 20px;
+  width: 100%;
+  height: 35px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  font-size: 10px;
+}
+
+.btn-singnin {
+  background-color: #6375f1;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.signup-text {
+  padding-top: 15px;
+}
+
+.google-icon {
+  width: 18px;
+  height: 18px;
+  margin-right: 8px;
+}
+
+.btn-google {
+  color: #919191;
+  border: 1px solid #919191;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.peppo {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+}
+
+.tienes_cuenta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.signup-link {
+  padding-left: 8px;
+  text-decoration: none;
+}
+
+.flecha {
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  margin-right: 3px;
+}
